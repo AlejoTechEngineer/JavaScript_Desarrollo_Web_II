@@ -19,6 +19,19 @@ Proyecto de desarrollo propio realizado por **Alejandro De Mendoza** como parte 
 
 ---
 
+## Arquitectura
+
+```mermaid
+flowchart TD
+    A[Proyecto JavaScript Desarrollo Web II] --> B[HTML5 - Estructura Semantica]
+    A --> C[CSS3 - Estilos y Diseno]
+    A --> D[JavaScript ES6+ - Logica de Aplicacion]
+    D --> E[Manipulacion DOM]
+    D --> F[Eventos y Callbacks]
+    D --> G[Fetch API / AJAX]
+    B & C & D --> H[Interfaz de Usuario - Navegador Web]
+```
+
 ## Autor
 
 **Alejandro De Mendoza**  
